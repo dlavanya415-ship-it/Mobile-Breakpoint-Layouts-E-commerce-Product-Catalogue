@@ -1,0 +1,6 @@
+{
+  "name": "Vespera Objects",
+  "description": "Mobile-first architectural e-commerce product catalogue engineered for 15,000+ records, adaptive touch/hover media queries, and hardened runtime security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
